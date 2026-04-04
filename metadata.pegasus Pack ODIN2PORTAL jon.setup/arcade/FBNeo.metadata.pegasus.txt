@@ -1,0 +1,198 @@
+collection: Arcade
+shortname: arcade
+extensions: zip
+launch: am start
+  -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
+  -e ROM {file.path}
+  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/fbneo_libretro_android.so
+  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
+  -e QUITFOCUS
+  --activity-clear-task
+  --activity-clear-top
+  --activity-no-history
+
+game: Street Fighter Alpha 3
+file: ./sfa3.zip
+
+game: Street Fighter Alpha
+file: ./sfa.zip
+
+game: Street Fighter Alpha 2
+file: ./sfz2al.zip
+
+game: Double Dragon 3
+file: ./ddragon3.zip
+
+game: Double Dragon 2
+file: ./ddragon2.zip
+
+game: Double Dragon
+file: ./doubledr.zip
+
+game: Dungeons & Dragons: Shadow over Mystara
+file: ./ddsom.zip
+
+game: Dungeons & Dragons: Tower of Doom
+file: ./ddtod.zip
+
+game: Metal Slug 1
+file: ./mslug.zip
+
+game: Metal Slug 2
+file: ./mslug2.zip
+
+game: Metal Slug 3
+file: ./mslug3.zip
+
+game: Metal Slug 4
+file: ./mslug4.zip
+
+game: Metal Slug 5
+file: ./mslug5.zip
+
+game: Metal Slug X
+file: ./mslugx.zip
+
+game: Michael Jackson's Moonwalker
+file: ./mwalk.zip
+
+game: Samurai Shodown II
+file: ./samsho2.zip
+
+game: Samurai Shodown III
+file: ./samsho3.zip
+
+game: Samurai Shodown IV
+file: ./samsho4.zip
+
+game: Samurai Shodown V
+file: ./samsho5.zip
+
+game: Samurai Shodown V Special
+file: ./samsh5sp.zip
+
+game: Samurai Shodown
+file: ./samsho.zip
+
+game: Street Fighter III : 2nd Impact
+file: ./sfiii2.zip
+
+game: Street Fighter III : 3rd Strike
+file: ./sfiii3.zip
+
+game: Street Fighter III : New Generation
+file: ./sfiii.zip
+
+game: The King of Fighters 2000
+file: ./kof2000.zip
+
+game: The King of Fighters 2001
+file: ./cthd2003.zip
+
+game: The King of Fighters 2001
+file: ./kof2001.zip
+
+game: The King of Fighters 2002
+file: ./kof2002.zip
+
+game: The King of Fighters 2003
+file: ./kof2003.zip
+
+game: The King of Fighters 1994
+file: ./kof94.zip
+
+game: The King of Fighters 1995
+file: ./kof95.zip
+
+game: The King of Fighters 1996
+file: ./kof96.zip
+
+game: The King of Fighters 1997
+file: ./kof97.zip
+
+game: The King of Fighters 1998
+file: ./kof98.zip
+
+game: The King of Fighters 1999
+file: ./kof99.zip
+
+game: The Last Blade 2
+file: ./lastbld2.zip
+
+game: The Last Blade
+file: ./lastblad.zip
+
+game: Vampire Hunter 2
+file: ./vhunt2.zip
+
+game: Vampire Hunter
+file: ./nwarr.zip
+
+game: Vampire Savior: The Lord of Vampire
+file: ./vsav.zip
+
+game: DarkStalkers: The Night Warriors
+file: ./dstlk.zip
+
+game: World Heroes 2
+file: ./wh2.zip
+
+game: World Heroes Perfect
+file: ./whp.zip
+
+game: World Heroes
+file: ./wh1.zip
+
+game: Red Earth
+file: ./redearth.zip
+
+game: X-Men vs. Street Fighter
+file: ./xmvsf.zip
+
+game: SNK Vs Capcom: SVC Chaos
+file: ./svcsplus.zip
+
+game: Hyper Street Fighter II
+file: ./hsf2.zip
+
+game: Street Fighter II: The World Warrior
+file: ./sf2.zip
+
+game: Street Fighter II: Champion Edition
+file: ./sf2ce.zip
+
+game: Street Fighter II': Hyper Fighting
+file: ./sf2hf.zip
+
+game: Street Fighter Alpha 2
+file: ./sfa2u.zip
+
+game: Street Fighter Alpha: Warriors' Dreams
+file: ./sfach.zip
+
+game: Super Gem Fighter Mini Mix
+file: ./sgemf.zip
+
+game: Super Puzzle Fighter II Turbo
+file: ./spf2t.zip
+
+game: Super Street Fighter II: The New Challengers
+file: ./ssf2.zip
+
+game: Super Street Fighter II Turbo
+file: ./ssf2t.zip
+
+game: Vampire Hunter 2: Darkstalkers Revenge
+file: ./vhunt2.zip
+
+game: Vampire Savior 2: The Lord of Vampire
+file: ./vsav2.zip
+
+game: Vampire Savior: The Lord of Vampire
+file: ./vsavu.zip
+
+game: X-Men: Children of the Atom
+file: ./xmcotau.zip
+
+game: Night Warriors: Darkstalkers' Revenge
+file: ./nwarr.zip

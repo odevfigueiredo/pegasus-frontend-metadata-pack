@@ -1,0 +1,158 @@
+collection: Android
+shortname: android
+extensions: and
+launch: start am
+
+game: Teenage Mutant Ninja Turtles: Shredder's Revenge
+file: ./Teenage Mutant Ninja Turtles Shredder's Revenge.and
+launch: am start -n com.playdigious.tmnt/crc64ce797c93931d6e91.MainActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Destiny: Rising
+file: ./Destiny Rising.and
+launch: am start -n com.netease.g108na/com.netease.game.MessiahNativeActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Metalstorm
+file: ./Metalstorm.and
+launch: am start -n com.starform.metalstorm/nativeunityandroid.NativeUnityAndroidActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Rush Rally 3
+file: ./Rush Rally 3.and
+launch: am start -n brownmonster.app.game.rushrally3/.RushRally3Activity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Bright Memory: Infinite
+file: ./Bright Memory Infinite.and
+launch: am start -n com.FYQD.BMI/com.epicgames.ue4.GameActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Evoland 2
+file: ./Evoland 2.and
+launch: am start -n com.playdigious.evoland2/.Evoland2Loading
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Evoland
+file: ./Evoland.and
+launch: am start -n air.com.shirogames.evoland12/.AIRAppEntry
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: DYSMANTLE
+file: ./DYSMANTLE.and
+launch: am start -n com.the10tons.dysmantle/com.the10tons.MainActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: 9th Dawn Remake
+file: ./9th Dawn Remake.and
+launch: am start -n com.Valorware.NinthDawnRemake/com.unity3d.player.UnityPlayerActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Hyper Light Drifter
+file: ./Hyper Light Drifter.and
+launch: am start -n com.abylight.HyperLightDrifter/.RunnerActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Diablo Immortal
+file: ./Diablo Immortal.and
+launch: am start -n com.blizzard.diablo.immortal/com.netease.game.MessiahNativeActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Minecraft - Bedrock Edition
+file: ./Minecraft Bedrock.and
+launch: am start -n com.mojang.minecraftpe/.MainActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Asphalt Legends
+file: ./Asphalt Legends.and
+launch: am start -n com.gameloft.android.ANMP.GloftA9HM/.MainActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Static Shift Racing
+file: ./Static Shift Racing.and
+launch: am start -n com.timbojimbo.ssr/.SsrPlayerActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Coromon
+file: ./Coromon.and
+launch: am start -n com.tragsoft.coromon/com.ansca.corona.CoronaActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Brutal DOOM
+file: ./Delta Touch.and
+launch: am start -n com.opentouchgaming.deltatouch/.EntryActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Undecember
+file: ./Undecember.and
+launch: am start -n com.linegames.udg/com.epicgames.ue4.GameActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: CarX Street
+file: ./CarX Street.and
+launch: am start -n com.carxtech.sr/com.unity3d.player.UnityPlayerActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Devil May Cry - Peak Of Combat
+file: ./Devil May Cry - Peak Of Combat.and
+launch: am start -n com.nebulajoy.act.dmcpoc/com.hutong.supersdk.MainActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: War Thunder
+file: ./War Thunder.and
+launch: am start -n com.gaijingames.wtm/.wtm
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Shadow Fight Arena
+file: ./Shadow Fight 4.and
+launch: am start -n com.nekki.shadowfightarena/com.nekki.unityplugins.NekkiNativeActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: CarX Drift Racing Online
+file: ./CarX Drift Racing 3.and
+launch: am start -n com.carxtech.carxdr3/com.unity3d.player.UnityPlayerActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history

@@ -1,0 +1,193 @@
+collection: Apps
+shortname: apps
+extensions: and
+launch: start am
+
+game: Winlator
+file: ./Winlator.and
+launch: am start -n com.winlator.cmod/.MainActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Play Games
+file: ./Play Games.and
+launch: am start -n com.google.android.play.games/com.google.android.gms.games.ui.destination.main.MainActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Play Store
+file: ./Play Store.and
+launch: am start -n com.android.vending/com.google.android.finsky.activities.MainActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Local Send
+file: ./LocalSend.and
+launch: am start -n org.localsend.localsend_app/.MainActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Packages Info
+file: ./Packages Info.and
+launch: am start -n com.oF2pks.applicationsinfo/.MainActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Odin Tools
+file: ./Odin Tools.and
+launch: am start -n de.langerhans.odintools/.main.MainActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Citron
+file: ./Citron.and
+launch: am start -n org.citron.citron_emu/.ui.main.MainActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Key Mapper
+file: ./Key Mapper.and
+launch: am start -n io.github.sds100.keymapper/.MainActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Sound Equalizer
+file: ./Sound Equalizer.and
+launch: am start -n james.dsp/me.timschneeberger.rootlessjamesdsp.activity.MainActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Moonlight
+file: ./Artemis.and
+launch: am start -n com.limelight.noir/com.limelight.PcView
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Gallery
+file: ./Gallery.and
+launch: am start -n com.android.gallery3d/.app.Gallery
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Azahar
+file: ./Azahar.and
+launch: am start -n io.github.lime3ds.android/org.citra.citra_emu.ui.main.MainActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Cemu
+file: ./Cemu.and
+launch: am start -n info.cemu.cemu/.MainActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Vita3K
+file: ./Vita3K.and
+launch: am start -n org.vita3k.emulator/org.vita3k.emulator.Emulator
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Dolphin
+file: ./Dolphin.and
+launch: am start -n org.dolphinemu.dolphinemu/.ui.main.MainActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Solid Explorer
+file: ./Solid Explorer.and
+launch: am start -n pl.solidexplorer2/pl.solidexplorer.SolidExplorer
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: App Dash
+file: ./App Dash.and
+launch: am start -n flar2.appdashboard/.MainActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: RetroArch (Arch64)
+file: ./RetroArch (Arch64).and
+launch: am start -n com.retroarch.aarch64/com.retroarch.browser.mainmenu.MainMenuActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: RetroArch
+file: ./RetroArch.and
+launch: am start -n com.retroarch/browser.mainmenu.MainMenuActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Steam Link
+file: ./Steam Link.and
+launch: am start -n com.valvesoftware.steamlink/.SteamShellActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: NetherSX2
+file: ./NetherSX2.and
+launch: am start -n xyz.aethersx2.android/.MainActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: DuckStation
+file: ./DuckStation.and
+launch: am start -n com.github.stenzek.duckstation/.MainActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: PPSSPP
+file: ./PPSSPP.and
+launch: am start -n org.ppsspp.ppsspp/.PpssppActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Eden
+file: ./Eden.and
+launch: am start -n dev.eden.eden_emulator/org.yuzu.yuzu_emu.ui.main.MainActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Obtainium
+file: ./Obtainium.and
+launch: am start -n dev.imranr.obtainium/.MainActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: YouTube
+file: ./YouTube.and
+launch: am start -n com.google.android.youtube/com.google.android.apps.youtube.app.application.Shell$MediaSearchActivity
+--activity-clear-task
+--activity-clear-top
+--activity-no-history
+
+game: Chrome
+file: ./Google.and
+launch: am start -n com.android.chrome/com.google.android.apps.chrome.Main
+--activity-clear-task
+--activity-clear-top
+--activity-no-history

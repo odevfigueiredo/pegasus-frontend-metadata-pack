@@ -1,0 +1,21 @@
+collection: Windows
+shortname: windows
+extensions: desktop
+launch: am start
+  -n com.winlator.cmod/com.winlator.cmod.XServerDisplayActivity
+  -e shortcut_path {file.path}
+  --activity-clear-task
+  --activity-clear-top
+  --activity-no-history
+
+game: Dead Cells
+file: ./deadcells.desktop
+
+game: Ultra Street Fighter IV
+file: ./Usfiv.desktop
+
+game: Devil May Cry 4: Special Edition
+file: ./DevilMayCry4SpecialEdition.desktop
+
+game: Hotline Miami 2
+file: ./HotlineMiami2.desktop

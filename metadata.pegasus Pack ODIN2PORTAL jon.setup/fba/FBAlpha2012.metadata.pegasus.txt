@@ -1,0 +1,148 @@
+collection: Arcade
+shortname: arcade
+extensions: zip
+launch: am start
+  -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
+  -e ROM {file.path}
+  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/fbalpha2012_libretro_android.so
+  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
+  -e QUITFOCUS
+  --activity-clear-task
+  --activity-clear-top
+  --activity-no-history
+
+game: Hyper Street Fighter II
+file: ./hsf2.zip
+
+game: Street Fighter II: The World Warrior
+file: ./sf2.zip
+
+game: Street Fighter II: Champion Edition
+file: ./sf2ce.zip
+
+game: Street Fighter II': Hyper Fighting
+file: ./sf2hf.zip
+
+game: Street Fighter Alpha 2
+file: ./sfa2u.zip
+
+game: Street Fighter Alpha 1: Warriors' Dreams
+file: ./sfach.zip
+
+game: Super Gem Fighter Mini Mix
+file: ./sgemf.zip
+
+game: Super Puzzle Fighter II Turbo
+file: ./spf2t.zip
+
+game: Super Street Fighter II: The New Challengers
+file: ./ssf2.zip
+
+game: Super Street Fighter II Turbo
+file: ./ssf2t.zip
+
+game: Vampire Hunter 2: Darkstalkers Revenge
+file: ./vhunt2.zip
+
+game: Vampire Savior 2: The Lord of Vampire
+file: ./vsav2.zip
+
+game: Vampire Savior: The Lord of Vampire
+file: ./vsavu.zip
+
+game: X-Men: Children of the Atom
+file: ./xmcotau.zip
+
+game: Night Warriors: Darkstalkers' Revenge
+file: ./nwarr.zip
+
+game: Alien vs. Predator
+file: ./avsp.zip
+
+game: Altered Beast
+file: ./altbeast.zip
+
+game: Art of Fighting 2
+file: ./aof2.zip
+
+game: Art of Fighting 3
+file: ./aof3.zip
+
+game: Art of Fighting
+file: ./aof.zip
+
+game: Cadillacs and Dinosaurs
+file: ./dinou.zip
+
+game: Captain Commando
+file: ./captcommr1.zip
+
+
+game: Cyberbots : Fullmetal Madness
+file: ./cybots.zip
+
+game: Dungeons & Dragons: Shadow over Mystara
+file: ./ddsom.zip
+
+game: Dungeons & Dragons: Tower of Doom
+file: ./ddtod.zip
+
+game: Fatal Fury
+file: ./fatfury1.zip
+
+game: Fatal Fury 2
+file: ./fatfury2.zip
+
+game: Fatal Fury 3
+file: ./fatfury3.zip
+
+game: Fatal Fury Special
+file: ./fatfursp.zip
+
+game: Garou: Mark of the Wolves
+file: ./garou.zip
+
+game: Armored Warriors
+file: ./armwar.zip
+
+game: Hyper Street Fighter II
+file: ./hsf2.zip
+
+game: JoJo no Kimyou na Bouken: Mirai e no Isan
+file: ./jojoba.zip
+
+game: Marvel Super Heroes
+file: ./msh.zip
+
+game: Marvel Super Heroes vs. Street Fighter
+file: ./mshvsf.zip
+
+game: Marvel vs. Capcom : Clash of Super Heroes
+file: ./mvscu.zip
+
+game: Samurai Shodown V
+file: ./samsho5.zip
+
+game: Vampire Hunter 2: Darkstalkers' Revenge
+file: ./vhunt2.zip
+
+game: Vampire Hunter: Darkstalkers' Revenge
+file: ./nwarr.zip
+
+game: Vampire Savior: The Lord of Vampire
+file: ./vsav.zip
+
+game: Vampire: The Night Warriors
+file: ./dstlk.zip
+
+game: World Heroes 2
+file: ./wh2.zip
+
+game: World Heroes Perfect
+file: ./whp.zip
+
+game: World Heroes
+file: ./wh1.zip
+
+game: X-Men vs. Street Fighter
+file: ./xmvsf.zip

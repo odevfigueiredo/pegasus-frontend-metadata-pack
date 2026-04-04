@@ -1,0 +1,7 @@
+collection: Switch
+shortname: switch
+extensions: nsp, xci
+launch: am start --user 0
+  -n ui.main.MainActivity/.activities.EmulationActivity
+  -a android.intent.action.VIEW
+  -d "{file.uri}"

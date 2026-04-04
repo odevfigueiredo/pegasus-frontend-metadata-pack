@@ -1,0 +1,107 @@
+collection: Game Boy Advance
+shortname: gba
+extensions: gba
+launch: am start
+  -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
+  -e ROM {file.path}
+  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/mgba_libretro_android.so
+  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
+  -e QUITFOCUS
+  --activity-clear-task
+  --activity-clear-top
+  --activity-no-history
+
+game: Advance Wars 2 : Black Hole Rising
+file: ./Advance Wars 2 - Black Hole Rising.zip
+
+game: Advance Wars
+file: ./Advance Wars.7z
+
+game: Astro Boy : Omega Factor
+file: ./Astro Boy - Omega Factor.zip
+
+game: Banjo-Kazooie : Grunty's Revenge
+file: ./Banjo-Kazooie - Grunty's Revenge.zip
+
+game: Castlevania : Aria of Sorrow
+file: ./Castlevania - Aria of Sorrow.zip
+
+game: Castlevania : Circle of the Moon
+file: ./Castlevania - Circle of the Moon.zip
+
+game: Castlevania : Harmony of Dissonance
+file: ./Castlevania - Harmony of Dissonance.zip
+
+game: Final Fantasy I & II : Dawn of Souls
+file: ./Final Fantasy I & II - Dawn of Souls.zip
+
+game: Final Fantasy Tactics Advance
+file: ./Final Fantasy Tactics Advance.zip
+
+game: Final Fantasy V Advance
+file: ./Final Fantasy V Advance.zip
+
+game: Final Fantasy VI Advance
+file: ./Final Fantasy VI Advance.zip
+
+game: Fire Emblem : The Sacred Stones
+file: ./Fire Emblem - The Sacred Stones.zip
+
+game: Fire Emblem
+file: ./Fire Emblem.zip
+
+game: Golden Sun : The Lost Age
+file: ./Golden Sun - The Lost Age.zip
+
+game: Golden Sun
+file: ./Golden Sun.zip
+
+game: Harvest Moon : Friends of Mineral Town
+file: ./Harvest Moon - Friends of Mineral Town.zip
+
+game: Mario & Luigi : Superstar Saga
+file: ./Mario & Luigi - Superstar Saga.zip
+
+game: Pokémon Emerald Version
+file: ./Pokemon - Emerald Version.zip
+
+game: Pokémon FireRed Version
+file: ./Pokemon - FireRed Version.zip
+
+game: Pokémon LeafGreen Version
+file: ./Pokemon - LeafGreen Version.zip
+
+game: Pokémon Ruby Version
+
+game: Pokémon Sapphire Version
+file: ./Pokemon - Sapphire Version.zip
+
+game: Shining Force : Resurrection of the Dark Dragon
+file: ./Shining Force - Resurrection of the Dark Dragon.zip
+
+game: Shining Soul II
+file: ./Shining Soul II.zip
+
+game: Shining Soul
+file: ./Shining Soul.zip
+
+game: Summon Night : Swordcraft Story 2
+file: ./Summon Night - Swordcraft Story 2.zip
+
+game: Summon Night : Swordcraft Story
+file: ./Summon Night - Swordcraft Story.zip
+
+game: Sword of Mana
+file: ./Sword of Mana.zip
+
+game: Tactics Ogre : The Knight of Lodis
+file: ./Tactics Ogre.zip
+
+game: The Legend of Zelda : A Link to the Past & Four Swords
+file: ./Legend of Zelda, The - A Link to the Past & Four Swords.zip
+
+game: The Legend of Zelda : The Minish Cap
+file: ./Legend of Zelda, The - The Minish Cap.zip
+
+game: Yoshi's Island: Super Mario Advance 3
+file: ./Super Mario Advance 3 - Yoshi's Island.zip

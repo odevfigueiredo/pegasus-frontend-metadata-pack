@@ -1,0 +1,11 @@
+collection: PlayStation
+shortname: psx
+extensions: chd, pbp
+assets.video: media/video/video.mp4
+launch: am start
+  -n com.github.stenzek.duckstation/.EmulationActivity
+  -e bootPath "{file.documenturi}"
+  --ez resumeState 1
+  --activity-clear-task
+  --activity-clear-top
+  --activity-no-history

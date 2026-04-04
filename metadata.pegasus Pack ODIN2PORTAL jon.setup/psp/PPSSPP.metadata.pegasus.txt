@@ -1,0 +1,11 @@
+collection: PSP
+shortname: PSP
+extensions: cso, iso, pbp, zip, chd
+assets.video: media/video/video.mp4
+launch: am start
+  -n org.ppsspp.ppsspp/org.ppsspp.ppsspp.PpssppActivity
+  -a android.intent.action.VIEW
+  -d {file.uri}
+  --activity-clear-task
+  --activity-clear-top
+  --activity-no-history

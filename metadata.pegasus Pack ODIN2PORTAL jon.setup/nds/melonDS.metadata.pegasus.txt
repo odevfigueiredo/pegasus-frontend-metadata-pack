@@ -1,0 +1,116 @@
+collection: Nintendo DS
+shortname: nds
+extensions: dsi, nds
+launch: am start
+  -n me.magnum.melonds/.ui.emulator.EmulationActivity
+  -a android.intent.action.VIEW
+  -d {file.uri}
+  --activity-clear-task
+  --activity-clear-top
+  --activity-no-history
+
+game: Advance Wars - Dual Strike
+file: ./Advance Wars - Dual Strike (Europe) (En,Fr,De,Es,It).nds
+
+game: Advance Wars: Days of Ruin
+file: ./Advance Wars - Days of Ruin (USA) (En,Fr,Es).nds
+
+game: Castlevania : Dawn of Sorrow
+file: ./Castlevania - Dawn of Sorrow (USA).nds
+
+game: Castlevania : Order of Ecclesia
+file: ./Castlevania - Order of Ecclesia (Europe) (En,Fr,De,Es,It).nds
+
+game: Castlevania : Portrait Of Ruin
+file: ./Castlevania - Portrait of Ruin (Europe) (En,Fr,De,Es,It).nds
+
+game: Chrono Trigger
+file: ./Chrono Trigger (USA) (En,Fr).nds
+
+game: Dragon Quest - The Hand of the Heavenly Bride
+file: ./Dragon Quest - The Hand of the Heavenly Bride (Europe) (En,Fr,De,Es,It).nds
+
+game: Dragon Quest : The Chapters of the Chosen
+file: ./Dragon Quest - The Chapters of the Chosen (Europe) (En,Fr,De,Es,It).nds
+
+game: Dragon Quest IX - Sentinels of the Starry Skies
+file: ./Dragon Quest IX - Sentinels of the Starry Skies (Europe) (En,Fr,De,Es,It).nds
+
+game: Dragon Quest VI : Realms of Revelation
+file: ./Dragon Quest VI - Realms of Revelation (USA) (En,Fr,Es).nds
+
+game: Final Fantasy III
+file: ./Final Fantasy III (Europe) (En,Fr,De,Es,It).nds
+
+game: Final Fantasy IV
+file: ./Final Fantasy IV (Europe) (En,Fr,De,Es,It).nds
+
+game: Fire Emblem : Shadow Dragon
+file: ./Fire Emblem - Shadow Dragon (Europe) (En,Fr,De,Es,It).nds
+
+game: Kirby : Power Paintbrush
+file: ./Kirby - Power Paintbrush (Europe) (En,Fr,De,Es,It).nds
+
+game: Kirby Super Star Ultra
+file: ./Kirby Super Star Ultra (USA).nds
+
+game: Mario & Luigi : Bowser's Inside Story
+file: ./Mario & Luigi - Bowser's Inside Story (Europe) (En,Fr,De,Es,It).nds
+
+game: Mario Kart DS
+file: ./Mario Kart DS (USA, Australia) (En,Fr,De,Es,It).nds
+
+game: Metal Slug 7
+file: ./Metal Slug 7 (Europe) (En,Fr,De,Es,It).nds
+
+game: New Super Mario Bros.
+file: ./New Super Mario Bros. (Europe) (En,Fr,De,Es,It).nds
+
+game: Phoenix Wright : Ace Attorney - Justice for All
+
+game: Phoenix Wright : Ace Attorney
+file: ./Phoenix Wright - Ace Attorney (USA).nds
+
+game: Pokémon Black Version 2
+file: ./Pokemon - Black Version 2 (USA, Europe) (NDSi Enhanced).nds
+
+game: Pokémon Black Version
+file: ./Pokemon - Black Version (USA, Europe) (NDSi Enhanced).nds
+
+game: Pokémon Diamond Version
+file: ./Pokemon - Diamond Version (USA) (Rev 5).nds
+
+game: Pokémon HeartGold Version
+file: ./Pokemon - HeartGold Version (USA).nds
+
+game: Pokémon Pearl Version
+file: ./Pokemon - Pearl Version (USA) (Rev 5).nds
+
+game: Pokémon Platinum Version
+
+game: Pokémon SoulSilver Version
+file: ./Pokemon - SoulSilver Version (USA, Australia).nds
+
+game: Pokémon White Version 2
+file: ./Pokemon - White Version 2 (USA, Europe) (NDSi Enhanced).nds
+
+game: Pokémon White Version
+file: ./Pokemon - White Version (USA, Europe) (NDSi Enhanced).nds
+
+game: Radiant Historia
+file: ./Radiant Historia (USA).nds
+
+game: Suikoden - Tierkreis
+file: ./Suikoden - Tierkreis (Europe) (En,Fr,De,Es,It).nds
+
+game: Tetris DS
+file: ./Tetris DS (USA, Australia).nds
+
+game: The Legend of Zelda : Phantom Hourglass
+file: ./Legend of Zelda, The - Phantom Hourglass (USA) (En,Fr,Es).nds
+
+game: The Legend of Zelda : Spirit Tracks
+file: ./Legend of Zelda, The - Spirit Tracks (USA, Australia) (En,Fr,Es).nds
+
+game: Yoshi's Island DS
+file: ./Yoshi's Island DS (USA).nds

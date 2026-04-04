@@ -1,0 +1,25 @@
+collection: Wii U
+shortname: wiiu
+extensions: wua
+launch: am start
+  -n info.cemu.cemu/.emulation.EmulationActivity
+  -a android.intent.action.VIEW
+  -d "{file.uri}"
+
+game: TEKKEN TAG TOURNAMENT 2
+file: ./TEKKEN TAG TOURNAMENT 2 Wii U EDITION (USA) (v32).wua
+
+game: The Legend of Zelda - Twilight Princess HD
+file: ./The Legend of Zelda - Twilight Princess HD (USA) (v81).wua
+
+game: Yoshi's Woolly World
+file: ./Yoshi's Woolly World (USA) (v32) (1).wua
+
+game: The Legend of Zelda - The Wind Waker HD
+file: ./The Legend of Zelda - The Wind Waker HD (USA).wua
+
+game: PIKMIN 3
+file: ./PIKMIN 3 (USA) (DLC) (v96).wua
+
+game:
+file:

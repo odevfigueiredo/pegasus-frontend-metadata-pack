@@ -1,0 +1,15 @@
+collection: Sega Genesis
+shortname: genesis
+extensions: zip, bin, bms, chd, cue, gen, gg, iso, m3u, md, mdx, sg, sgd, smd, sms
+launch: am start
+  -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
+  -e ROM {file.path}
+  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/genesis_plus_gx_libretro_android.so
+  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
+  -e QUITFOCUS
+  --activity-clear-task
+  --activity-clear-top
+  --activity-no-history
+
+Game: Mortal Kombat III
+File: ./Mortal Kombat 3 (USA).zip

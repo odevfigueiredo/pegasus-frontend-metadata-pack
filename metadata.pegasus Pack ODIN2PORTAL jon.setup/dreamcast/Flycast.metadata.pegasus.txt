@@ -1,0 +1,23 @@
+collection: Sega Dreamcast
+shortname: dreamcast
+extensions: chd, m3u
+launch: am start
+  -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
+  -e ROM {file.path}
+  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/flycast_libretro_android.so
+  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
+  -e QUITFOCUS
+  --activity-clear-task
+  --activity-clear-top
+  --activity-no-history
+
+game: Capcom vs. SNK
+
+game: Capcom vs. SNK 2 : Millionaire Fighting 2001
+file: ./Capcom vs. SNK 2 - Millionaire Fighting 2001.m3u
+
+game: JoJo's Bizarre Adventure
+file: ./JoJos Bizarre Adventure (USA).chd
+
+game: Power Stone 2
+file: ./Power Stone 2 (Europe).chd

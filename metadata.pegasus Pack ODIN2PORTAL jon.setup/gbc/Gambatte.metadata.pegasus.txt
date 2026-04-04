@@ -1,0 +1,56 @@
+collection: Game Boy Color
+shortname: gbc
+extensions: dmg, gb, gbc
+assets.video: media/video/video.mp4
+launch: am start
+  -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
+  -e ROM {file.path}
+  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/gambatte_libretro_android.so
+  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
+  -e QUITFOCUS
+  --activity-clear-task
+  --activity-clear-top
+  --activity-no-history
+
+game: Harvest Moon 2 GBC
+file: ./Harvest Moon 2.zip
+
+game: Harvest Moon 3 GBC
+file: ./Harvest Moon 3.zip
+
+game: Harvest Moon GBC
+file: ./Harvest Moon.zip
+
+game: Mario Golf
+file: ./Mario Golf.zip
+
+game: Metal Gear
+file: ./Metal Gear Solid.zip
+
+game: Pokémon Crystal Version
+file: ./Pokemon - Crystal Version.zip
+
+game: Pokémon Gold Version
+file: ./Pokemon - Gold Version.zip
+
+game: Pokémon Silver Version
+file: ./Pokemon - Silver Version.zip
+
+game: Rayman : Mister Dark no Wana
+file: ./Rayman.zip
+
+game: Rayman 2 : The Great Escape
+file: ./Rayman 2.zip
+
+game: Shantae
+file: ./Shantae.zip
+
+game: Super Mario Bros. Deluxe
+file: ./Super Mario Bros. Deluxe.zip
+
+game: The Legend of Zelda : Oracle of Ages
+file: ./Legend of Zelda, The - Oracle of Ages.zip
+
+game: The Legend of Zelda : Oracle of Seasons
+file: ./Legend of Zelda, The - Oracle of Seasons.zip
+

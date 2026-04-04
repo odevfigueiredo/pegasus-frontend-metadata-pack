@@ -1,0 +1,99 @@
+collection: Nintendo 64
+shortname: n64
+extensions: bin, n64, u1, v64, z64
+launch: am start
+  -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
+  -e ROM {file.path}
+  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/mupen64plus_next_gles3_libretro_android.so
+  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
+  -e QUITFOCUS
+  --activity-clear-task
+  --activity-clear-top
+  --activity-no-history
+
+game: Banjo-Kazooie
+file: ./Banjo-Kazooie (USA).z64
+
+game: Conker's Bad Fur Day
+file: ./Conker's Bad Fur Day (Europe).z64
+
+game: Diddy Kong Racing
+file: ./Diddy Kong Racing (USA) (En,Fr).z64
+
+game: Donkey Kong 64
+file: ./Donkey Kong 64 (USA).z64
+
+game: Doom 64
+file: ./Doom 64 (USA).z64
+
+game: Duke Nukem 64
+file: ./Duke Nukem 64 (USA).z64
+
+game: F-Zero X
+file: ./F-Zero X (USA).z64
+
+game: Killer Instinct Gold
+file: ./Killer Instinct Gold (USA) (Rev 2).z64
+
+game: Kirby 64 : The Crystal Shards
+file: ./Kirby 64 - The Crystal Shards (USA).z64
+
+game: Mario Golf
+file: ./Mario Golf (USA).z64
+
+game: Mario Kart 64
+file: ./Mario Kart 64 (USA).z64
+
+game: Mega Man 64
+file: ./Mega Man 64 (USA).z64
+
+game: Paper Mario
+file: ./Paper Mario (USA).z64
+
+game: Perfect Dark
+file: ./Perfect Dark (USA) (Rev 1).z64
+
+game: Pokémon Stadium 2
+file: ./Pokemon Stadium 2 (USA).z64
+
+game: Pokémon Stadium
+file: ./Pokemon Stadium (USA).z64
+
+game: Quake
+file: ./Quake (USA).z64
+
+game: South Park Rally
+file: ./South Park Rally (USA).z64
+
+game: South Park
+file: ./South Park (USA).z64
+
+game: Star Fox 64
+file: ./Star Fox 64 (USA).z64
+
+game: StarCraft 64
+file: ./StarCraft 64 (USA).z64
+
+game: Super Mario 64
+file: ./Super Mario 64 (USA).z64
+
+game: The Legend of Zelda : Ocarina of Time
+file: ./The Legend of Zelda - Ocarina of Time (USA).z64
+
+game: Turok 1 : Dinosaur Hunter
+file: ./Turok - Dinosaur Hunter (USA).z64
+
+game: Turok 2 : Seeds Of Evil
+file: ./Turok 2 - Seeds of Evil (USA) (Rev 1).z64
+
+game: Turok 3 : Shadow of Oblivion
+file: ./Turok 3 - Shadow of Oblivion (Europe).z64
+
+game: Wave Race 64
+file: ./Wave Race 64 - Kawasaki Jet Ski (USA) (Rev 1).z64
+
+game: WipEout 64
+file: ./Wipeout 64 (USA).z64
+
+game: The Legend of Zelda: Majora's Mask
+file: ./Legend of Zelda, The - Majora's Mask (USA).n64
