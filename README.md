@@ -63,3 +63,7 @@ This pack is designed to be adapted:
 * Modify naming conventions to match your workflow
 
 
+
+## Validation and portability
+
+Review metadata syntax against your installed Pegasus version. Use portable path placeholders, test launch arguments on each target OS and check external emulator links before release. No ROMs, proprietary firmware, copyrighted artwork or third-party assets should be redistributed without permission. Existing files are preserved; compatibility and licensing remain subject to verification.
