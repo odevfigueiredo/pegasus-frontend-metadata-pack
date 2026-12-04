@@ -1,0 +1,30 @@
+name: Repository quality checks
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate Pegasus metadata structure without launching emulators
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          files = sorted(Path('.').rglob('*.metadata.pegasus.txt'))
+          assert files, 'Missing metadata'
+          for p in files:
+              s = p.read_text(encoding='utf-8-sig')
+              assert any(l.startswith('collection:') and l.partition(':')[2].strip() for l in s.splitlines()), str(p)
+              assert any(l.startswith('launch:') and l.partition(':')[2].strip() for l in s.splitlines()), str(p)
+              assert '\x00' not in s, str(p)
+          print(f'{len(files)} metadata files checked; launch compatibility remains manual')
+          PY
