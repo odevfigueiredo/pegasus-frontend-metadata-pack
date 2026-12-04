@@ -2,6 +2,8 @@
 
 A structured and curated metadata pack by [jon.setup](https://www.youtube.com/@jonsetup) designed to enhance content organization and visual presentation in Pegasus Frontend environments.
 
+[![Repository quality checks](https://github.com/odevfigueiredo/pegasus-frontend-metadata-pack/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/odevfigueiredo/pegasus-frontend-metadata-pack/actions/workflows/quality.yml)
+
 ---
 
 ## 🎮 Supported Emulators
